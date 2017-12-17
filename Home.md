@@ -7,6 +7,24 @@
 
 `npm install`
 
+## To run the project:
+
+### Android
+
+ionic cordova platform add android
+
+ionic cordova build android
+
+ionic cordova run android
+
+### iOS
+
+ionic cordova platform add iOS
+
+ionic cordova build iOS
+
+ionic cordova run iOS
+
 ## Add pet via NFC or QR Code
 In order to import a pet you must write its properties in the following format:
 
